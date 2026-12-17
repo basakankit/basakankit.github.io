@@ -3,7 +3,7 @@
 layout: post
 title:  "Building a Radio-Based Wi-Fi ISP | Network Management System (NMS) – Proof of Concept"
 date: 2026-12-17 
-tags: []
+tags: [Network Management Sytem, DIY, ISP, Wi-Fi, Radio, POC, Proof-of-concept]
 ---
 
 Have you ever though of building your own Wi-Fi network?\
