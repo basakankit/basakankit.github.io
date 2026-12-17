@@ -38,7 +38,7 @@ The architecture is designed with potential real-world ISP deployment in mind, w
 
 ![Arranging Folders]({{ "/assets/nms/nms_realworld.png" }})
 
-Futher the Wi-Fi Radio can be deployed with openWrt firmware and Wi-Fi 7 (or any other version) for delivering high-speed connectivity and greater bandwith helping network infrastructure to support demaning higher AI compute in todays world eg. Vehicle-to-vehicle(V2V) communication in crowd-sources hazard detection on roads in semi-autonomous/autonomous vehicles, support immersive experience in metaverse etc. 
+Futher the Wi-Fi Radio can be deployed with openWrt firmware and Wi-Fi 7 (or any other version) for delivering high-speed connectivity and greater bandwith helping network infrastructure to support demaning higher AI compute in todays world eg. Vehicle-to-vehicle(V2V) communication in crowd-sourced hazard detection on roads in semi-autonomous/autonomous vehicles, support immersive experience in metaverse etc. 
 
 ![Arranging Folders]({{ "/assets/nms/future_scope.png" }})
 
