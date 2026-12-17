@@ -16,5 +16,15 @@ NMS registers, monitors and manages Wi-Fi radios and the connected user devices 
 In the demonstration to simulate the networking infrastructure of Wi-Fi Radios and User devices I have used Virtual Machines.
 
 <div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%;">
-  <iframe src="https://youtu.be/guySt5Nu600?si=a42BCSh0ZXr0EUR0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allowfullscreen></iframe>
+
+  <iframe
+    src="https://www.youtube.com/embed/a42BCSh0ZXr0EUR0"
+    title="NMS Proof of Concept Demonstration"
+    style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+    frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+
 </div>
