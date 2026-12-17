@@ -6,7 +6,7 @@ date: 2026-12-17
 tags: [Network Management Sytem, DIY, ISP, Wi-Fi, Radio, POC, Proof-of-concept]
 ---
 
-Have you ever though of building your own Wi-Fi network?\
+Have you ever though of building your own Wi-Fi network?
 
 Well its actually not that complicated and with a bit of integration of some software/hardware components you can easily deploy a ISP and provide internet connectivity through Wi-Fi to people in remote and urban areas fostering digital inclusiveness iressepective of the region. 
 
