@@ -21,6 +21,15 @@ The NMS is designed for easier onboading of users providing a customer portal ha
 
 
 The Admininstrator portal acts as center stage of NMS which helps in monitoring, approving Radio Device with IP addresses, MAC addresses, heartbeats (if radio is health/unhealth), online/offline.
-Along with features to make changes to customer or radio setting to troubleshoot in case of network errors or downtime. There is also a map feature to oversee radio activity at a glance.
+Along with features to make changes or updates to customer or radio setting to troubleshoot in case of network errors or downtime. There is also a map feature to oversee radio activity at a glance.
 
 ![Arranging Folders]({{ "/assets/nms/nms_screen.png" }})
+
+Next, for simulation of Wi-Fi Radios and user device have configured Virtual Machines, building a local internet where the User Device VM succesfully pings google.com by following a router from User Device VM <-> Radio01 VM <-> NMS <-> internet.
+
+Below diagram shows architecture of network simulation using Virtual Machines,
+
+![Arranging Folders]({{ "/assets/nms/architectureVM.png.png" }})
+
+VM's have been configured with network adapters and Radio VM has also been configured to route network traffic from user by enabling IPv4 forwarding.
+
