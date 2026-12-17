@@ -10,9 +10,9 @@ Have you ever though of building your own Wi-Fi network?
 
 Well its actually not that complicated and with a bit of integration of some software/hardware components you can easily deploy a ISP and provide internet connectivity through Wi-Fi to people in remote and urban areas fostering digital inclusiveness iressepective of the region. 
 
-In this blog post, I will demonstrate how with the Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated to build a DIY ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
+In this blog post, I will demonstrate how with the Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated to build a Do-It-Yourself(DIY) ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
 
-The NMS registers, monitors and manages Wi-Fi radios and the connected user devices using SSIDs(Usernames in a way), IP addresses and MAC addresses helping you to provide Wi-Fi connectivity at scale.
+The NMS registers, monitors and manages Wi-Fi radios and the connected user devices using SSIDs(Usernames in a way), IP addresses and MAC addresses helping to provide Wi-Fi connectivity at scale.
 
 In the demonstration to simulate the networking infrastructure of Wi-Fi Radios and User devices I have used Virtual Machines.
 
