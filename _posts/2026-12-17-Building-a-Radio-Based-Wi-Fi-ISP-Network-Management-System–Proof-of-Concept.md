@@ -25,11 +25,22 @@ Along with features to make changes or updates to customer or radio setting to t
 
 ![Arranging Folders]({{ "/assets/nms/nms_screen.png" }})
 
-Next, for simulation of Wi-Fi Radios and user device have configured Virtual Machines, building a local internet where the User Device VM succesfully pings google.com by following a router from User Device VM <-> Radio01 VM <-> NMS <-> internet.
+Next, for simulation of Wi-Fi Radios and user device have configured Virtual Machines, building a local internet where the User Device VM is succesfully tested by pinging google.com. The ping followes the route from User Device VM <-> Radio01 VM <-> NMS <-> internet.
 
 Below diagram shows architecture of network simulation using Virtual Machines,
 
-![Arranging Folders]({{ "/assets/nms/architectureVM.png.png" }})
+![Arranging Folders]({{ "/assets/nms/architectureVM.png" }})
 
-VM's have been configured with network adapters and Radio VM has also been configured to route network traffic from user by enabling IPv4 forwarding.
+VM's have been configured with network adapters and Radio VM has also been configured to route network traffic by enabling IPv4 forwarding.
+
+The architecture is designed with potential real-world ISP deployment in mind, with scope for integration with DHCP, RADIUS and DNS services. Containerization and Kubernetes are potential future approaches for supporting scalability as the network grows.
+
+![Arranging Folders]({{ "/assets/nms/nms_bigger_pic.png" }})
+
+![Arranging Folders]({{ "/assets/nms/nms_realworld.png" }})
+
+Futher the Wi-Fi Radio be deployed with openWrt firmware and Wi-Fi 7 (or any other version) for delivering high-speed connectivity and greater bandwith helping network infrastructure to support demaning higher AI compute in todays world eg. Vehicle-to-vehicle(V2V) communication in crowd-sources hazard detection on roads in semi-autonomous/autonomous vehicles, support imersive experience in metaverse etc. 
+
+![Arranging Folders]({{ "/assets/nms/future_scope.png" }})
+
 
