@@ -21,7 +21,7 @@ In the demonstration to simulate the networking infrastructure of Wi-Fi Radios a
 The NMS is designed for easier onboading of users providing a customer portal having features like authentication system (with register, login and reset password with email), network & security configuration along with Wi-Fi parameters.
 
 
-The Admininstrator portal acts as the center stage of NMS which helps in monitoring Radio and User Devices with IP addresses, MAC addresses, heartbeats (if radio is health/unhealth), online/offline.
+The Admininstrator portal acts as the center stage of NMS which helps in monitoring Radio and User Devices with IP addresses, MAC addresses, heartbeats (if radio is healthy/unhealthy), online/offline.
 Also there are features to make changes or updates to customer or radio setting to troubleshoot in case of network errors or downtime. There is also a map feature to oversee radio activity at a glance.
 
 ![Arranging Folders]({{ "/assets/nms/nms_screen.png" }})
