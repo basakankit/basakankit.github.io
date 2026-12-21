@@ -6,12 +6,13 @@ date: 2026-12-17
 tags: [Network Management System, DIY, ISP, Wi-Fi, Radio, POC, Proof-of-concept]
 ---
 
-Have you ever though of building your own Wi-Fi network for fast, reliable and affordable internet connectivity?
+Have you ever though of building your own Wi-Fi network that provides fast, reliable and affordable internet connectivity?
 
 Well, with the help of outdoor Wi-Fi radios covering a larger radius than traditional Wi-Fi routers, we can do that. By connecting multiple homes through strategically deployed radios managed by a NMS, we can eliminate the need for individual routers in every home, creating a shared, scalable wireless network that makes high-speed internet more accessible and economical.
 
+In this blog post, I will demonstrate how with the Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated with DHCP, RADIUS etc to build a Do-It-Yourself(DIY) ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
 
-In this blog post, I will demonstrate how with the Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated to build a Do-It-Yourself(DIY) ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
+![Arranging Folders]({{ "/assets/nms/nms_bigger_pic.png" }})
 
 The NMS registers, monitors and manages Wi-Fi radios and the connected user devices using SSIDs(Usernames in a way), IP addresses and MAC addresses helping to provide Wi-Fi connectivity at scale.
 
@@ -36,7 +37,6 @@ Below diagram shows architecture of network simulation using Virtual Machines,
 
 The architecture is designed with potential real-world ISP deployment in mind, with scope for integration with DHCP, RADIUS and DNS services. Containerization and Kubernetes are potential future approaches for supporting scalability as the network grows.
 
-![Arranging Folders]({{ "/assets/nms/nms_bigger_pic.png" }})
 
 ![Arranging Folders]({{ "/assets/nms/nms_realworld.png" }})
 
