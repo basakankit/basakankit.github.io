@@ -4,4 +4,16 @@ title: Projects
 permalink: /projects/
 ---
 
-Hi There! I am Ankit Basak. 
+## WrispNMS
+
+Developed a Network Management System (NMS) that leverages outdoor Wi-Fi radios to deliver wireless broadband connectivity across multiple homes and communities through a shared network infrastructure. By reducing the reliance on individual routers and wired connections in every household, the system makes high-speed internet more accessible, scalable and affordable in both urban and remote areas.
+
+[Know More][know-more] 
+
+
+[know-more]: https://ankitbasak.com/2026/12/17/Building-a-Radio-Based-Wi-Fi-ISP-Network-Management-System-Proof-of-Concept.html
+
+
+## APITderibit
+
+Developed a High-Performance Order Execution and Management System to trade cryptocurrencies on Deribit-Test, a cryptocurrency derivatives exchange.
