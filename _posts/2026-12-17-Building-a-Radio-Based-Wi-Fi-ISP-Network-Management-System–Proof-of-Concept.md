@@ -10,7 +10,7 @@ Have you ever though of building your own Wi-Fi network that provides fast, reli
 
 Well, with the help of outdoor Wi-Fi radios covering a larger radius than traditional Wi-Fi routers, we can do that. By connecting multiple homes through strategically deployed radios managed by a NMS, we can eliminate the need for individual routers in every home, creating a shared, scalable wireless network that makes high-speed internet more accessible and economical.
 
-In this blog post, I will demonstrate how with the WrispNMS, Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated with DHCP, RADIUS etc to build a Do-It-Yourself(DIY) ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
+In this blog post, I will demonstrate how with the WrispNMS, Network Management System(NMS) I have designed and developed, helps to deploy and manage internet connectivity with Wi-Fi Radios. NMS can be further integrated with DHCP, RADIUS etc., to build a Do-It-Yourself(DIY) ISP and provide internet connectivity with Wi-Fi Radios to a vast user base.
 
 ![Arranging Folders]({{ "/assets/nms/nms_bigger_pic.png" }})
 
