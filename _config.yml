@@ -21,6 +21,7 @@
 title: Ankit's Blog
 email:
 description: >- # this means to ignore newlines until "baseurl:"
+  A digital space for my thoughts and the things I am working on.
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "basakankit.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: 
