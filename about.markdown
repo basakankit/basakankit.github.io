@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-Hi There! I am Ankit Basak./ 
+Hi There! I am Ankit Basak.<br>
 A Computer Science and Engineering graduate from KIIT, Bhubaneshwar. 
 
 Recently, with my LFX mentor [Micky Kumar][mk] at Magma Core, I worked on a Proof-Of-Concept project - [WrispNMS][wrispnms] to delivery high-speed internet connectivity reliably with Wi-Fi radios in remote and urban areas at affordable costs.
