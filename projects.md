@@ -56,7 +56,7 @@ Collaborated with fellow team members on this project as part of the final-year 
 
 Handled a highly imbalanced European Credit Card Fraud Dataset and experimented with various ML algorithms to detect fraudulent transactions.
 
-[Detailed Analysis Insights Report][analysis-insights]
+[Detailed Analysis Insights Report][analysis-insights] <br>
 [Github][git-hub-ccf] 
 
 [git-hub-ccf]: https://github.com/basakankit/Credit-Card-Fraud-Detection
