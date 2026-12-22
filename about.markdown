@@ -5,16 +5,16 @@ permalink: /about/
 ---
 
 Hi There! I am Ankit Basak.  
-Final year Computer Science and Engineering student in KIIT, Bhubaneshwar. Currently a linux foundation mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution.  
-I have interests in software development, networks, cloud and data analysis.
+A recent Computer Science and Engineering graduate from KIIT, Bhubaneshwar. Previously, I was a Linux Foundation Mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution. 
+I hold a [Cisco Certified Network Associate][ccna-credly-link] (CCNA) Certification and have worked on software development, network, data science projects.
 
 Beyond tech, I enjoy photography, capturing stories hidden in everyday life.  
 
-You can explore my photography portfolio on [flickr][flickr-link], my technical work in [Github][github-link] and connect with me on [linkedin][linkedin-link].
+You can explore my photography portfolio on [instagram][insta-link] or [flickr][flickr-link], my technical work in [Github][github-link] and connect with me on [linkedin][linkedin-link].
 
 
-
-
+[ccna-credly-link]: https://www.credly.com/badges/f0ff0e67-e1f4-46b1-9aae-bc63f72b8b49/public_url
+[insta-link]: https://www.instagram.com/basak.ankit_/
 [flickr-link]: https://www.flickr.com/photos/ankitbasak/
 [magma-link]: https://magmacore.org/
 [github-link]: https://github.com/basakankit

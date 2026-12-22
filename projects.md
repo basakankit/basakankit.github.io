@@ -4,6 +4,11 @@ title: Projects
 permalink: /projects/
 ---
 
+## Sensify 
+
+Currently working on a Wi-Fi Sensing Project to detect human movements in a room with the help of Wi-Fi.
+
+
 ## WrispNMS
 
 Developed a Network Management System (NMS) that leverages outdoor Wi-Fi radios to deliver wireless internet connectivity across multiple homes and communities through a shared network infrastructure. By reducing the reliance on individual routers and wired connections in every household, the system makes high-speed internet more accessible, scalable and affordable in both urban and remote areas.
@@ -22,7 +27,7 @@ Developed a High-Performance Order Execution and Management System to trade cryp
 
 [demo-video]: https://youtu.be/_x-HNOWuJEQ?si=WkkXtzkWgJvL0yb2
 
-## Sensify (Ongoing Project)
+
 
 
 ## Credit Card Fraud Detection
