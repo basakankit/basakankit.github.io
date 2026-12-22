@@ -17,6 +17,9 @@ Developed a Network Management System (NMS) that leverages outdoor Wi-Fi radios 
 
 [know-more]: https://ankitbasak.com/2026/12/17/Building-a-Radio-Based-Wi-Fi-ISP-Network-Management-System-Proof-of-Concept.html
 
+## Magma Core Project @ The Linux Foundation
+
+As an LFX mentee, worked on simulating and testing end-to-end telecommunication network environments using UERANSIM, PacketRusher, and srsRAN within a Docker-based Magma deployment on Ubuntu. Analysed network traffic and signalling flows using Wireshark and PCAP files to investigate network behaviour and troubleshoot connectivity issues. Documented deployment workflows, configurations, testing procedures, and troubleshooting steps. Also contributed to DevOps automation to streamline deployment and testing workflows.
 
 ## APITderibit
 
@@ -28,7 +31,7 @@ Developed a High-Performance Order Execution and Management System to trade cryp
 [demo-video]: https://youtu.be/_x-HNOWuJEQ?si=WkkXtzkWgJvL0yb2
 
 
-## Analyzing Healthcare Accessibility in Sudan
+## Analyzing Healthcare Accessibility in Sudan (Open-Source Project)
 
 Analyzed disease surveillance data using Exploratory Data Analysis (EDA) techniques to find patterns in illness and deaths across Sudan using machine learning models to support healthcare planning.
 
@@ -39,9 +42,9 @@ Analyzed disease surveillance data using Exploratory Data Analysis (EDA) techniq
 
 ## Mandi-Hub (Agriconnect)
 
-Contributed to the Research & Development (R&D) of an e-commerce platform aimed at empowering marginalized smallholder farming communities in rural India through inclusive technology. Participated in brainstorming, researching, and conceptualizing solutions to reduce food miles, ensure fair and transparent pricing, and promote sustainable agricultural practices. Explored approaches aligned with the United Nations Sustainable Development Goals (SDGs), particularly Zero Hunger (SDG 2), Climate Action (SDG 13), and Responsible Consumption and Production (SDG 12).
+Contributed to the Research & Development (R&D) of an e-commerce platform aimed at empowering marginalized smallholder farming communities in rural India through inclusive technology. Brainstorming, conceptualized and designed solutions to reduce food miles, ensure fair and transparent pricing, and promote sustainable agricultural practices. Explored approaches aligned with the United Nations Sustainable Development Goals (SDGs), particularly Zero Hunger (SDG 2), Climate Action (SDG 13), and Responsible Consumption and Production (SDG 12).
 
-Collaborated with fellow team members on this project as part of the final-year major project at KIIT Deemed to be University (KIIT DU), under the guidance of [Prof. Kumar Devdutta][kd].
+Collaborated with fellow team members on this project as part of the final-year major project at KIIT DU, under the guidance of [Prof. Kumar Devdutta][kd].
 
 [kd]: https://cse.kiit.ac.in/profiles/kumar-devadutta/
 
@@ -49,7 +52,8 @@ Collaborated with fellow team members on this project as part of the final-year 
 
 Handled a highly imbalanced European Credit Card Fraud Dataset and experimented with various ML algorithms to detect fraudulent transactions.
 
-[Github][git-hub-ccf]  [Detailed Analysis Insights Report][analysis-insights]
+[Detailed Analysis Insights Report][analysis-insights]
+[Github][git-hub-ccf] 
 
 [git-hub-ccf]: https://github.com/basakankit/Credit-Card-Fraud-Detection
 [analysis-insights]: https://drive.google.com/file/d/1nPt2CepGWXsyT-VWiqNJ6TvJiycfSIij/view?usp=sharing
