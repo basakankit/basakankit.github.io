@@ -28,6 +28,28 @@ Developed a High-Performance Order Execution and Management System to trade cryp
 [demo-video]: https://youtu.be/_x-HNOWuJEQ?si=WkkXtzkWgJvL0yb2
 
 
+## Analyzing Healthcare Accessibility in Sudan
+
+Analyzed disease surveillance data using Exploratory Data Analysis (EDA) techniques to find patterns in illness and deaths across Sudan using machine learning models to support healthcare planning.
+
+[GitHub][git-hub-sudan]
+
+[git-hub-sudan]: https://github.com/OmdenaAI/SudanChapter_AnalyzeHealthcareAccessibility
 
 
-## Credit Card Fraud Detection
+## Mandi-Hub (Agriconnect)
+
+Contributed to the Research & Development (R&D) of an e-commerce platform aimed at empowering marginalized smallholder farming communities in rural India through inclusive technology. Participated in brainstorming, researching, and conceptualizing solutions to reduce food miles, ensure fair and transparent pricing, and promote sustainable agricultural practices. Explored approaches aligned with the United Nations Sustainable Development Goals (SDGs), particularly Zero Hunger (SDG 2), Climate Action (SDG 13), and Responsible Consumption and Production (SDG 12).
+
+Collaborated with fellow team members on this project as part of the final-year major project at KIIT Deemed to be University (KIIT DU), under the guidance of [Prof. Kumar Devdutta][kd].
+
+[kd]: https://cse.kiit.ac.in/profiles/kumar-devadutta/
+
+## Credit Card Fraud Detection 
+
+Handled a highly imbalanced European Credit Card Fraud Dataset and experimented with various ML algorithms to detect fraudulent transactions.
+
+[Github][git-hub-ccf]  [Detailed Analysis Insights Report][analysis-insights]
+
+[git-hub-ccf]: https://github.com/basakankit/Credit-Card-Fraud-Detection
+[analysis-insights]: https://drive.google.com/file/d/1nPt2CepGWXsyT-VWiqNJ6TvJiycfSIij/view?usp=sharing
