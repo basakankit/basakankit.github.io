@@ -5,7 +5,11 @@ permalink: /about/
 ---
 
 Hi There! I am Ankit Basak.  
-A recent Computer Science and Engineering graduate from KIIT, Bhubaneshwar. Previously, I was a Linux Foundation Mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution. 
+A recent Computer Science and Engineering graduate from KIIT, Bhubaneshwar. 
+Recently, with my LFX mentor [Micky Kumar][mk] at Magma Core, I worked on a Proof-Of-Concept project - WrispNMS to delivery high-speed internet connectivity reliably with Wi-Fi radios in remote and urban areas at affordable costs.
+
+Previously in early months of 2026, I was a Linux Foundation Mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution. In the summer of 2025, I was a summer intern at Fi-Tek (a fintech solutions company), working on frontend development.
+
 I hold a [Cisco Certified Network Associate][ccna-credly-link] (CCNA) Certification and have worked on software development, network, data science projects.
 
 Beyond tech, I enjoy photography, capturing stories hidden in everyday life.  
@@ -13,6 +17,8 @@ Beyond tech, I enjoy photography, capturing stories hidden in everyday life.
 You can explore my photography portfolio on [instagram][insta-link] or [flickr][flickr-link], my technical work in [Github][github-link] and connect with me on [linkedin][linkedin-link].
 
 
+
+[ml]: https://www.linkedin.com/in/mickykumar/
 [ccna-credly-link]: https://www.credly.com/badges/f0ff0e67-e1f4-46b1-9aae-bc63f72b8b49/public_url
 [insta-link]: https://www.instagram.com/basak.ankit_/
 [flickr-link]: https://www.flickr.com/photos/ankitbasak/
