@@ -21,6 +21,10 @@ Developed a Network Management System (NMS) that leverages outdoor Wi-Fi radios 
 
 As an LFX mentee, worked on simulating and testing end-to-end telecommunication network environments using UERANSIM, PacketRusher, and srsRAN within a Docker-based Magma deployment on Ubuntu. Analysed network traffic and signalling flows using Wireshark and PCAP files to investigate network behaviour and troubleshoot connectivity issues. Documented deployment workflows, configurations, testing procedures, and troubleshooting steps. Also contributed to DevOps automation to streamline deployment and testing workflows.
 
+[Magma Core][magma-link] is an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution.
+
+[magma-link]: https://magmacore.org/
+
 ## APITderibit
 
 Developed a High-Performance Order Execution and Management System to trade cryptocurrencies on Deribit-Test, a cryptocurrency derivatives exchange.

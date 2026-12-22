@@ -9,7 +9,7 @@ A Computer Science and Engineering graduate from KIIT, Bhubaneshwar.
 
 Recently, with my LFX mentor [Micky Kumar][mk] at Magma Core, I worked on a Proof-Of-Concept project - [WrispNMS][wrispnms] to delivery high-speed internet connectivity reliably with Wi-Fi radios in remote and urban areas at affordable costs.
 
-Previously in early months of 2026, I was a Linux Foundation Mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution. In the summer of 2025, as an intern at [Fi-Tek][fi-tek] (a fintech solutions company), worked with web-technologies and .NET, ensuring production ready webpages in the [Global WealthES][gwes] product.
+In the Spring of 2026, I was a Linux Foundation Mentee in the [Magma Core][magma-link] project, an open-source software platform that gives network operators an open, flexible and extendable mobile core network solution. In the summer of 2025, as an intern at [Fi-Tek][fi-tek] (a fintech solutions company), worked with web-technologies and .NET, ensuring production ready webpages in the [Global WealthES][gwes] product.
 
 I hold a [Cisco Certified Network Associate][ccna-credly-link] (CCNA) Certification and have worked on software development, network, data science projects.
 
